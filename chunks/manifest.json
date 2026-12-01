@@ -1,0 +1,557 @@
+{
+  "version": 24,
+  "total": 5059,
+  "chunkSize": 500,
+  "license": "CC-BY-SA-4.0",
+  "provenance": "TR↔EN pairs: adaptation of Wiktionary data (CC BY-SA 4.0, via kaikki.org), every pair hand-reviewed; ~1240 headwords selected from CEFR-J/Octanove and translated by hand for WORDRIS. CEFR levels: CEFR-J Wordlist 1.5 (Yukio Tono, Tokyo University of Foreign Studies; free commercial use with citation) and Octanove Vocabulary Profile C1/C2 1.0 (Octanove Labs, CC BY-SA 4.0), via github.com/openlanguageprofiles/olp-en-cefrj. \"ease\" rank: hermitdave/FrequencyWords en_50k (OpenSubtitles 2018, CC BY-SA 4.0). Emoji/category metadata by WORDRIS. Game code is not licensed hereby.",
+  "generatedAt": "2026-12-01T10:26:51.202Z",
+  "qualityGate": "cefr-ref-v1 (CEFR-J 1.5 + Octanove C1/C2 1.0)",
+  "chunks": [
+    {
+      "id": "00",
+      "file": "chunk-00.json",
+      "count": 500,
+      "cefr": [
+        "A1"
+      ],
+      "categories": [
+        "animals",
+        "food",
+        "objects",
+        "nature",
+        "places",
+        "body",
+        "people",
+        "verbs",
+        "adjectives",
+        "colors",
+        "numbers",
+        "abstract",
+        "home",
+        "school",
+        "work",
+        "travel",
+        "clothes",
+        "sports",
+        "tech",
+        "health",
+        "weather",
+        "time",
+        "kitchen",
+        "music",
+        "city",
+        "farm",
+        "space",
+        "emotions"
+      ]
+    },
+    {
+      "id": "01",
+      "file": "chunk-01.json",
+      "count": 500,
+      "cefr": [
+        "A1",
+        "A2"
+      ],
+      "categories": [
+        "animals",
+        "food",
+        "objects",
+        "nature",
+        "places",
+        "body",
+        "people",
+        "verbs",
+        "adjectives",
+        "colors",
+        "numbers",
+        "abstract",
+        "home",
+        "school",
+        "work",
+        "travel",
+        "clothes",
+        "sports",
+        "tech",
+        "health",
+        "weather",
+        "time",
+        "music",
+        "city",
+        "ocean",
+        "space",
+        "emotions",
+        "tools"
+      ]
+    },
+    {
+      "id": "02",
+      "file": "chunk-02.json",
+      "count": 500,
+      "cefr": [
+        "A2"
+      ],
+      "categories": [
+        "animals",
+        "food",
+        "objects",
+        "nature",
+        "places",
+        "body",
+        "people",
+        "verbs",
+        "adjectives",
+        "colors",
+        "numbers",
+        "abstract",
+        "home",
+        "school",
+        "work",
+        "travel",
+        "clothes",
+        "sports",
+        "tech",
+        "health",
+        "weather",
+        "time",
+        "kitchen",
+        "music",
+        "city",
+        "farm",
+        "space",
+        "emotions",
+        "tools"
+      ]
+    },
+    {
+      "id": "03",
+      "file": "chunk-03.json",
+      "count": 500,
+      "cefr": [
+        "A2",
+        "B1"
+      ],
+      "categories": [
+        "animals",
+        "food",
+        "objects",
+        "nature",
+        "places",
+        "body",
+        "people",
+        "verbs",
+        "adjectives",
+        "colors",
+        "numbers",
+        "abstract",
+        "home",
+        "school",
+        "work",
+        "travel",
+        "clothes",
+        "sports",
+        "tech",
+        "health",
+        "weather",
+        "time",
+        "kitchen",
+        "music",
+        "city",
+        "farm",
+        "ocean",
+        "space",
+        "emotions",
+        "tools"
+      ]
+    },
+    {
+      "id": "04",
+      "file": "chunk-04.json",
+      "count": 500,
+      "cefr": [
+        "B1"
+      ],
+      "categories": [
+        "animals",
+        "food",
+        "objects",
+        "nature",
+        "places",
+        "body",
+        "people",
+        "verbs",
+        "adjectives",
+        "numbers",
+        "abstract",
+        "home",
+        "school",
+        "work",
+        "travel",
+        "clothes",
+        "sports",
+        "tech",
+        "health",
+        "weather",
+        "time",
+        "kitchen",
+        "music",
+        "city",
+        "farm",
+        "space",
+        "emotions",
+        "tools"
+      ]
+    },
+    {
+      "id": "05",
+      "file": "chunk-05.json",
+      "count": 500,
+      "cefr": [
+        "B1"
+      ],
+      "categories": [
+        "animals",
+        "food",
+        "objects",
+        "nature",
+        "places",
+        "body",
+        "people",
+        "verbs",
+        "adjectives",
+        "numbers",
+        "abstract",
+        "home",
+        "school",
+        "work",
+        "travel",
+        "clothes",
+        "sports",
+        "tech",
+        "health",
+        "weather",
+        "time",
+        "kitchen",
+        "music",
+        "city",
+        "ocean",
+        "space",
+        "emotions",
+        "tools"
+      ]
+    },
+    {
+      "id": "06",
+      "file": "chunk-06.json",
+      "count": 500,
+      "cefr": [
+        "B1",
+        "B2"
+      ],
+      "categories": [
+        "animals",
+        "food",
+        "objects",
+        "nature",
+        "places",
+        "body",
+        "people",
+        "verbs",
+        "adjectives",
+        "numbers",
+        "abstract",
+        "home",
+        "school",
+        "work",
+        "travel",
+        "clothes",
+        "sports",
+        "tech",
+        "health",
+        "weather",
+        "time",
+        "kitchen",
+        "music",
+        "city",
+        "farm",
+        "ocean",
+        "space",
+        "emotions",
+        "tools"
+      ]
+    },
+    {
+      "id": "07",
+      "file": "chunk-07.json",
+      "count": 500,
+      "cefr": [
+        "B2"
+      ],
+      "categories": [
+        "animals",
+        "food",
+        "objects",
+        "nature",
+        "places",
+        "body",
+        "people",
+        "verbs",
+        "adjectives",
+        "colors",
+        "numbers",
+        "abstract",
+        "home",
+        "school",
+        "work",
+        "travel",
+        "clothes",
+        "sports",
+        "tech",
+        "health",
+        "weather",
+        "time",
+        "kitchen",
+        "music",
+        "city",
+        "farm",
+        "ocean",
+        "space",
+        "emotions",
+        "tools"
+      ]
+    },
+    {
+      "id": "08",
+      "file": "chunk-08.json",
+      "count": 500,
+      "cefr": [
+        "B2",
+        "C1"
+      ],
+      "categories": [
+        "animals",
+        "food",
+        "objects",
+        "nature",
+        "places",
+        "body",
+        "people",
+        "verbs",
+        "adjectives",
+        "colors",
+        "numbers",
+        "abstract",
+        "home",
+        "school",
+        "work",
+        "travel",
+        "clothes",
+        "sports",
+        "tech",
+        "health",
+        "weather",
+        "time",
+        "kitchen",
+        "music",
+        "city",
+        "farm",
+        "ocean",
+        "space",
+        "emotions",
+        "tools"
+      ]
+    },
+    {
+      "id": "09",
+      "file": "chunk-09.json",
+      "count": 500,
+      "cefr": [
+        "C1",
+        "C2"
+      ],
+      "categories": [
+        "animals",
+        "food",
+        "objects",
+        "nature",
+        "places",
+        "body",
+        "people",
+        "verbs",
+        "adjectives",
+        "colors",
+        "numbers",
+        "abstract",
+        "home",
+        "school",
+        "work",
+        "travel",
+        "clothes",
+        "sports",
+        "tech",
+        "health",
+        "weather",
+        "time",
+        "kitchen",
+        "music",
+        "city",
+        "farm",
+        "ocean",
+        "space",
+        "emotions",
+        "tools"
+      ]
+    },
+    {
+      "id": "10",
+      "file": "chunk-10.json",
+      "count": 59,
+      "cefr": [
+        "C2"
+      ],
+      "categories": [
+        "animals",
+        "food",
+        "nature",
+        "people",
+        "verbs",
+        "adjectives",
+        "colors",
+        "numbers",
+        "abstract",
+        "school",
+        "work",
+        "clothes",
+        "sports",
+        "tech",
+        "health",
+        "music",
+        "farm",
+        "ocean",
+        "space"
+      ]
+    }
+  ],
+  "categories": {
+    "animals": {
+      "tr": "Hayvanlar",
+      "en": "Animals"
+    },
+    "food": {
+      "tr": "Yiyecek",
+      "en": "Food"
+    },
+    "objects": {
+      "tr": "Eşyalar",
+      "en": "Objects"
+    },
+    "nature": {
+      "tr": "Doğa",
+      "en": "Nature"
+    },
+    "places": {
+      "tr": "Yerler",
+      "en": "Places"
+    },
+    "body": {
+      "tr": "Vücut",
+      "en": "Body"
+    },
+    "people": {
+      "tr": "İnsanlar",
+      "en": "People"
+    },
+    "verbs": {
+      "tr": "Fiiller",
+      "en": "Verbs"
+    },
+    "adjectives": {
+      "tr": "Sıfatlar",
+      "en": "Adjectives"
+    },
+    "colors": {
+      "tr": "Renkler",
+      "en": "Colors"
+    },
+    "numbers": {
+      "tr": "Sayılar",
+      "en": "Numbers"
+    },
+    "abstract": {
+      "tr": "Soyut",
+      "en": "Abstract"
+    },
+    "home": {
+      "tr": "Ev",
+      "en": "Home"
+    },
+    "school": {
+      "tr": "Okul",
+      "en": "School"
+    },
+    "work": {
+      "tr": "İş",
+      "en": "Work"
+    },
+    "travel": {
+      "tr": "Seyahat",
+      "en": "Travel"
+    },
+    "clothes": {
+      "tr": "Giysi",
+      "en": "Clothes"
+    },
+    "sports": {
+      "tr": "Spor",
+      "en": "Sports"
+    },
+    "tech": {
+      "tr": "Teknoloji",
+      "en": "Tech"
+    },
+    "health": {
+      "tr": "Sağlık",
+      "en": "Health"
+    },
+    "weather": {
+      "tr": "Hava",
+      "en": "Weather"
+    },
+    "time": {
+      "tr": "Zaman",
+      "en": "Time"
+    },
+    "kitchen": {
+      "tr": "Mutfak",
+      "en": "Kitchen"
+    },
+    "music": {
+      "tr": "Müzik",
+      "en": "Music"
+    },
+    "city": {
+      "tr": "Şehir",
+      "en": "City"
+    },
+    "farm": {
+      "tr": "Çiftlik",
+      "en": "Farm"
+    },
+    "ocean": {
+      "tr": "Okyanus",
+      "en": "Ocean"
+    },
+    "space": {
+      "tr": "Uzay",
+      "en": "Space"
+    },
+    "emotions": {
+      "tr": "Duygular",
+      "en": "Emotions"
+    },
+    "tools": {
+      "tr": "Araçlar",
+      "en": "Tools"
+    }
+  }
+}

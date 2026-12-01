@@ -1,0 +1,45 @@
+WORDRIS word bank — attribution
+================================
+
+License of the word data: Creative Commons Attribution-ShareAlike 4.0
+International (CC BY-SA 4.0) — https://creativecommons.org/licenses/by-sa/4.0/
+Public copy of the current word bank: https://github.com/vortum1/wordris-word-bank
+
+1) Translation pairs (TR↔EN)
+   Adaptation of Wiktionary data licensed under CC BY-SA 4.0, extracted via
+   https://kaikki.org/ (Wiktionary copyrights:
+   https://en.wiktionary.org/wiki/Wiktionary:Copyrights).
+   Changes made for WORDRIS: single-token/atomic filter, normalization,
+   deduplication, CEFR/emoji/category metadata, and a full manual review of
+   every pair (translations corrected, unsuitable pairs removed, Turkish
+   compound spelling checked against TDK Güncel Türkçe Sözlük; 2026-11-30).
+   About 1240 further headwords were selected from the CEFR-J / Octanove
+   lists below and translated into Turkish by hand for WORDRIS (2026-11-30).
+   Not endorsed by the Wikimedia Foundation.
+
+2) CEFR levels (A1–C2)
+   - The CEFR-J Wordlist Version 1.5. Compiled by Yukio Tono, Tokyo
+     University of Foreign Studies (Tono Laboratory, TUFS). Retrieved from
+     http://www.cefr-j.org/download.html (via the repository below).
+     Free of charge for research and commercial purposes, provided it is cited.
+   - Octanove Vocabulary Profile C1/C2 Version 1.0, Octanove Labs
+     (http://www.octanove.com/), licensed under CC BY-SA 4.0.
+   Both retrieved from https://github.com/openlanguageprofiles/olp-en-cefrj
+   Neither CEFR-J nor Open Language Profiles is responsible for any
+   inaccuracies in the data.
+
+3) "ease" ordering field
+   Derived from English word-frequency ranks in hermitdave/FrequencyWords
+   (OpenSubtitles 2018, en_50k), content licensed under CC BY-SA 4.0:
+   https://github.com/hermitdave/FrequencyWords
+   Only the rank position (combined with word length) is stored; the
+   frequency list itself is not distributed.
+
+Emoji choices, categories, ids and chunking are WORDRIS's own work and are
+distributed with the word data under the same CC BY-SA 4.0 license.
+
+This notice applies to the **word data** only. It does not license the
+WORDRIS game engine, WebView HTML game, native app shell, artwork, mascot,
+or brand.
+
+Full terms: docs/WORD_DATA_LICENSE.md

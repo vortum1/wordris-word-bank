@@ -1,0 +1,11 @@
+Creative Commons Attribution-ShareAlike 4.0 International (CC-BY-SA 4.0)
+
+This repository contains ONLY the WORDRIS TR↔EN word bank (JSON chunks).
+It does NOT contain the WORDRIS game engine, WebView HTML, React Native app,
+or any other application source code.
+
+You are free to share and adapt this word data under CC-BY-SA 4.0:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Attribution and provenance: see NOTICE and WORD_DATA_LICENSE.md
+Full legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
